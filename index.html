@@ -367,7 +367,7 @@
     // =========================================================================
     // Otomatis: false saat berjalan di Google Apps Script (google.script.run tersedia),
     // true saat dibuka di Preview/Canvas. Untuk memaksa mode, ganti nilainya dengan true / false.
-    const IS_PREVIEW =false (typeof google !== 'undefined' && google.script && google.script.run);
+    const IS_PREVIEW =!(typeof google !== 'undefined' && google.script && google.script.run);
 
     // =========================================================================
     // KONSTANTA & REFERENSI DOKUMEN KELUARGA
